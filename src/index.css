@@ -1,0 +1,95 @@
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+    margin: 0;
+    font-family: 'Nunito', 'Fredoka', -apple-system, BlinkMacSystemFont, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+code {
+    font-family:
+        source-code-pro, Menlo, Monaco, Consolas, "Courier New", monospace;
+}
+
+@layer base {
+    :root {
+        --background: 210 100% 97%;
+        --foreground: 220 30% 20%;
+        --card: 0 0% 100%;
+        --card-foreground: 220 30% 20%;
+        --popover: 0 0% 100%;
+        --popover-foreground: 220 30% 20%;
+        --primary: 45 100% 51%;
+        --primary-foreground: 220 30% 20%;
+        --secondary: 195 100% 50%;
+        --secondary-foreground: 0 0% 100%;
+        --muted: 210 40% 96%;
+        --muted-foreground: 220 20% 50%;
+        --accent: 140 65% 55%;
+        --accent-foreground: 0 0% 100%;
+        --success: 140 65% 55%;
+        --success-foreground: 0 0% 100%;
+        --warning: 25 95% 53%;
+        --warning-foreground: 0 0% 100%;
+        --destructive: 0 84% 60%;
+        --destructive-foreground: 0 0% 98%;
+        --border: 220 15% 88%;
+        --input: 220 15% 88%;
+        --ring: 45 100% 51%;
+        --radius: 1rem;
+        --gradient-playful: linear-gradient(135deg, hsl(45 100% 51%), hsl(25 95% 53%));
+        --gradient-cool: linear-gradient(135deg, hsl(195 100% 50%), hsl(140 65% 55%));
+        --gradient-sky: linear-gradient(180deg, hsl(210 100% 97%), hsl(195 100% 92%));
+        --shadow-soft: 0 4px 20px -4px hsl(220 30% 20% / 0.15);
+        --shadow-glow: 0 0 30px hsl(45 100% 51% / 0.3);
+        --shadow-blue-glow: 0 0 30px hsl(195 100% 50% / 0.3);
+        --transition-bounce: 0.3s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+        --transition-smooth: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+}
+
+@layer base {
+    * {
+        @apply border-border;
+    }
+    body {
+        @apply bg-background text-foreground;
+    }
+}
+
+@layer base {
+    [data-debug-wrapper="true"] {
+        display: contents !important;
+    }
+
+    [data-debug-wrapper="true"] > * {
+        margin-left: inherit;
+        margin-right: inherit;
+        margin-top: inherit;
+        margin-bottom: inherit;
+        padding-left: inherit;
+        padding-right: inherit;
+        padding-top: inherit;
+        padding-bottom: inherit;
+        column-gap: inherit;
+        row-gap: inherit;
+        gap: inherit;
+        border-left-width: inherit;
+        border-right-width: inherit;
+        border-top-width: inherit;
+        border-bottom-width: inherit;
+        border-left-style: inherit;
+        border-right-style: inherit;
+        border-top-style: inherit;
+        border-bottom-style: inherit;
+        border-left-color: inherit;
+        border-right-color: inherit;
+        border-top-color: inherit;
+        border-bottom-color: inherit;
+    }
+}
